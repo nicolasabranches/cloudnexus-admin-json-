@@ -1,0 +1,23 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Cloud Server Advanced",
+      "categoria": "Infraestrutura",
+      "preco": "299.90"
+    },
+    {
+      "id": "2",
+      "nome": "Nexus Shield Firewall",
+      "categoria": "Segurança",
+      "preco": "150.00"
+    },
+    {
+      "nome": "Armazenamento SSD Hot-Storage",
+      "categoria": "Infraestrutura",
+      "preco": "45.00",
+      "id": "L9BG_eJ6EsI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
